@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.mypy_cache/
+
+# 실행 시 생성되는 사용자 데이터/출력물
+data/
+*.tmp
+/export*.csv
+/rejected*.csv
