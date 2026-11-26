@@ -2,8 +2,12 @@ __pycache__/
 *.py[cod]
 .mypy_cache/
 
-# 실행 시 생성되는 사용자 데이터/출력물
-data/
+# 실행 시 생성되는 사용자 데이터, 백업, CSV 출력물
+/data/
+/item*_backup/
+/*.csv
 *.tmp
-/export*.csv
-/rejected*.csv
+
+# 개인 학습 자료와 평가 준비 파일
+/docs/
+/tests/

@@ -7,3 +7,8 @@ date,type,category,amount,memo,tags
 2024-02-06,expense,food,,금액 누락,
 2024-02-07,expense,food,7000,쉼표가 있는데 따옴표 없음,meal,lunch
 2024-02-08,income,salary,3000000,2월 월급,
+2026-11-19,expense,study,3000,오류 섞인 CSV의 정상 행: 필기구,"CSV,공부,연습"
+2026-11-31,expense,food,5000,오류 예시: 없는 날짜,
+2026-11-20,spend,food,5000,오류 예시: 잘못된 타입,
+2026-11-20,expense,not_registered,5000,오류 예시: 미등록 카테고리,
+2026-11-20,expense,food,-100,오류 예시: 음수 금액,

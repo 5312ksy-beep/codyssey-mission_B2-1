@@ -4,3 +4,6 @@ date,type,category,amount,memo,tags
 2024-01-10,expense,food,12000,점심,"meal,lunch"
 2024-01-11,expense,transport,1500,버스,
 2024-01-25,expense,shopping,45000,"운동화, 양말",
+2026-11-19,expense,food,4000,CSV 연습: 빵 구입,"CSV,간식,연습"
+2026-11-20,expense,transport,1500,CSV 연습: 귀가 버스,"CSV,교통,연습"
+2026-11-21,income,salary,10000,CSV 연습: 추가 용돈,"CSV,용돈,연습"
